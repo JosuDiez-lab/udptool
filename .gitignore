@@ -7,8 +7,7 @@ Makefile
 # SFDK build directory
 .sfdk/
 
-# RPM packages
-rpm/
+# RPM packages (rpm/ holds the spec, which is tracked)
 RPMS/
 
 # Empty/generated files
